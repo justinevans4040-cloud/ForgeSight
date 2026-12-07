@@ -121,7 +121,30 @@ The glove reads the torch angle live from the helmet cameras + IMU and compares 
 - **Voice mic + bone-conduction audio** — commands and alerts without taking hands off the torch.
 - **Battery pack** — belt-mounted, full-shift runtime, hot-swappable.
 - **Shop link** — Wi-Fi / local mesh to the shop network; verification reports sync when the pass ends.
-- **Shell** — ANSI Z87.1+ rated, standard hard-hat and respirator compatible.
+- **Shell** — carbon-fiber-reinforced advanced polymer, ANSI Z87.1+ rated, hard-hat and respirator compatible (full spec in §4b).
+
+---
+
+## 4b. Safety Certification & Weight
+
+**OSHA rated, no exceptions.** The helmet is PPE first and a computer second.
+
+- **OSHA 29 CFR 1910.252(b)(2)** — eye and face protection for welding, cutting, and brazing; **29 CFR 1910.133** — eye and face protection general requirements.
+- **ANSI/ISEA Z87.1+** — impact-rated eye and face protection; the visor and ADF meet the high-impact (+) rating, optical class 1.
+- **ANSI/ISEA Z89.1** — hard-hat compatible; the shell mounts to standard hard-hat suspensions.
+- **Auto-darkening filter** — ANSI Z87.1 rated, shade 5–13, switching fast enough that the arc never reaches the eye unfiltered; **fail-dark** — if the electronics die, the filter still darkens.
+- **Respirator compatible** — works with powered air-purifying respirators (PAPR) for fume-heavy work.
+- **Certification path** — third-party tested and certified before any field trial; no uncertified helmet goes on a welder's head.
+
+**Lightweight by design.** A standard auto-darkening hood runs about 1 lb (450–500 g). The HUD, cameras, and sensors add weight — the polymers take it back:
+
+- **Carbon-fiber-reinforced shell** — same impact rating as steel-reinforced hoods at a fraction of the weight.
+- **Advanced polymer frame** — glass-filled nylon and polycarbonate structure; the visor housing and camera mounts are molded, not machined.
+- **Weight budget: under 2 lbs (900 g) on the head, total** — battery, the heaviest part, rides on the belt, not the helmet.
+- **Balanced, not just light** — weight centered over the crown, not hanging off the front; a front-heavy hood causes neck fatigue by lunch.
+- **All-day comfort** — padded, adjustable headgear; the welder forgets the tech is there.
+
+The rule: the tech must never make the helmet heavier or less safe than the hood it's replacing.
 
 ---
 
