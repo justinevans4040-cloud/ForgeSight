@@ -76,11 +76,39 @@ This is the F-35's real trick, and it's the heart of the helmet.
 - **Post-pass scan** — the moment a pass ends, the helmet scans the bead profile against spec and flags rework immediately, while the welder is still in position.
 - **Remote expert view** — a supervisor or inspector sees exactly what the welder sees, live, and can draw on the welder's visor ("grind here", "tie in there").
 - **Record & playback** — every weld recorded with its HUD data, for training, certification evidence, and proving the weld was right.
-- **Haptic nudge** — a subtle vibration when travel speed or angle drifts out of band; the welder corrects without ever looking away.
+- **Haptic glove** — vibration motors in the welding glove, tuned per weld type and position (see §3d). Belt-battery powered, same pack as the helmet.
 - **Air & fume warning** — particulate sensor in the helmet; alerts when fume levels rise and the respirator needs attention.
 - **Process-aware shade** — ADF adapts automatically to MIG, TIG, or stick, and to amperage.
 - **Offline mode** — the helmet works with no shop network; reports sync when it's back in range.
 - **Digital twin sync** — every weld written back to the part's digital twin: as-built, with evidence, pass by pass.
+
+---
+
+## 3d. Glove Haptics — Optimal Angle by Weld Type
+
+The visor shows the angle. The glove *feels* it.
+
+Vibration motors in the welding glove give directional haptic cues while the welder works — no looking away, no reading numbers, just feel. Each weld type and position has its own optimal-angle profile, and the glove is tuned to it:
+
+| Weld type / position | Optimal angle the glove holds you to |
+|---|---|
+| MIG, flat (1G/1F) | Push 10–15° travel, 90° work angle |
+| MIG, vertical up (3G) | Push 5–10°, slight weave, watch the puddle |
+| TIG, flat (1G) | Push 15–20° travel, 90° work, tight arc |
+| TIG, pipe (5G/6G) | Angle follows the clock position — glove re-tunes as you walk the pipe |
+| Stick, flat (1G) | Drag 15–30° travel, 90° work |
+| Stick, overhead (4G) | Drag 10–15°, short arc, tight control |
+| Overhead / out-of-position | Tighter tolerance band — smaller drift allowed before the glove speaks |
+
+**How it feels:**
+- **In band** — silent. The glove says nothing when the angle is right.
+- **Drifting** — a soft pulse on the side to correct toward (thumb side = tilt forward, pinky side = tilt back).
+- **Out of spec** — a firm double-buzz until the angle comes back.
+- **Pattern, not noise** — short pulse = angle, long pulse = travel speed, so the welder knows which one to fix without looking.
+
+The glove reads the torch angle live from the helmet cameras + IMU and compares it against the WPS profile for the joint being welded. Change the joint or the process and the glove re-tunes automatically — the welder never programs anything.
+
+**Why gloves, not just the visor:** the visor is for information; the glove is for instinct. A welder's hands already know what right feels like — the haptics train that instinct and catch drift before the eye does. In a blind weld, where the visor overlay is doing the seeing, the glove is doing the steering.
 
 ---
 
