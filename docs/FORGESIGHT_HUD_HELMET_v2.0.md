@@ -119,6 +119,7 @@ The glove reads the torch angle live from the helmet cameras + IMU and compares 
 - **Front cameras:** visible-light + IR weld-pool camera, shielded from spatter.
 - **IMU head tracking** — the overlay stays locked to the joint as the welder moves.
 - **Voice mic + bone-conduction audio** — commands and alerts without taking hands off the torch.
+- **Bluetooth camera pairing** — external cameras pair to the helmet over Bluetooth, no cables: a second-angle shop camera, a borescope for inside pipe, a supervisor's tablet camera. Pair once, auto-connect after. The helmet fuses every paired feed into the same overlay.
 - **Battery pack** — belt-mounted, full-shift runtime, hot-swappable.
 - **Shop link** — Wi-Fi / local mesh to the shop network; verification reports sync when the pass ends.
 - **Shell** — carbon-fiber-reinforced advanced polymer, ANSI Z87.1+ rated, hard-hat and respirator compatible (full spec in §4b).
