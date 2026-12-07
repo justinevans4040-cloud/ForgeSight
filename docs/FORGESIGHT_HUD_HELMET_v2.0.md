@@ -32,6 +32,8 @@ Projected onto the visor, overlaid on the live weld:
 | **Heat input** | Live amps/volts, computed heat input vs. the allowed window |
 | **Bead profile** | Weld-pool width and shape vs. the required profile |
 | **Defect flags** | Undercut, porosity risk, lack of fusion — flagged the instant the camera sees it |
+| **See-through joint** | The hidden side of the joint, rendered from the CAD model — see the root, the backside, and what's behind the part |
+| **Optimal-angle guide** | A ghost torch showing the ideal angle and direction; your torch aligns to it |
 | **Step / work order** | Current joint, pass number, what's next |
 | **Verdict** | VERIFIED / REVIEW REQUIRED / MANUAL — same three statuses as v1.0 |
 
@@ -49,6 +51,36 @@ Everything is minimal and out of the center of vision. The puddle is always the 
 | Look-to-aim — target follows the pilot's head | Joint tracking follows the welder's head and torch |
 | Voice control — hands are busy flying | Voice control — hands are busy welding |
 | Night vision built into the helmet | Low-light / dark-shop vision through the cameras |
+
+---
+
+## 3b. Augmented Reality: See-Through & Blind Welds
+
+This is the F-35's real trick, and it's the heart of the helmet.
+
+**See through the part.** The helmet registers the workpiece against its CAD model and renders the hidden side of the joint in the visor — the root, the backside, the far wall of a pipe. The welder sees *through* the metal the way an F-35 pilot sees through the airframe. No guessing where the root is. No mirror, no second pair of eyes.
+
+**Blind welds, made visible.** Pipe joints, inside corners, overhead, tight assemblies — anywhere the joint itself is out of direct sight. The HUD shows the joint line, the root gap, and the torch position relative to it, all from the CAD registration and head tracking. The welder follows the overlay, not line of sight.
+
+**Optimal-angle guide.** A translucent "ghost torch" floats in the visor at the ideal work angle, travel angle, and stick-out for the current joint and WPS. The welder steers their real torch to match the ghost. Drift off the angle and the ghost turns amber, then red — corrected before the bead goes wrong, not after.
+
+**Fit-up check before the arc.** Before striking, the helmet measures the real joint — root gap, bevel angle, misalignment — against the WPS and says GO or FIX IT. A bad fit-up caught in ten seconds saves a cut-out and a re-weld.
+
+---
+
+## 3c. Additional Capabilities
+
+- **Thermal overlay** — live heat map of the joint: interpass temperature, cooling rate, heat-affected zone. Too hot to lay the next pass? The visor says so.
+- **Weld-pool magnification** — pinch-zoom the puddle in the visor for fine TIG work without leaning in.
+- **Multi-pass tracking** — which pass, which layer, what's done, what's left; interpass temp checked between every pass.
+- **Post-pass scan** — the moment a pass ends, the helmet scans the bead profile against spec and flags rework immediately, while the welder is still in position.
+- **Remote expert view** — a supervisor or inspector sees exactly what the welder sees, live, and can draw on the welder's visor ("grind here", "tie in there").
+- **Record & playback** — every weld recorded with its HUD data, for training, certification evidence, and proving the weld was right.
+- **Haptic nudge** — a subtle vibration when travel speed or angle drifts out of band; the welder corrects without ever looking away.
+- **Air & fume warning** — particulate sensor in the helmet; alerts when fume levels rise and the respirator needs attention.
+- **Process-aware shade** — ADF adapts automatically to MIG, TIG, or stick, and to amperage.
+- **Offline mode** — the helmet works with no shop network; reports sync when it's back in range.
+- **Digital twin sync** — every weld written back to the part's digital twin: as-built, with evidence, pass by pass.
 
 ---
 
